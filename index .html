@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <link href='https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap' rel='stylesheet'><style>.leaflet-popup-content-wrapper{border-radius:12px;}.leaflet-popup-content{font-family:'Cairo',sans-serif !important;direction:rtl;text-align:right;margin:10px 12px;max-height:320px;overflow-y:auto;}.card{width:265px;color:#1f2937;}.card img{width:100%;height:140px;object-fit:cover;border-radius:10px;margin-bottom:8px;display:block;}.card h4{margin:0 0 4px 0;font-size:15px;font-weight:700;color:#0f172a;}.card .tag{display:inline-block;font-size:11px;background:#eef2ff;color:#1e3a8a;padding:2px 8px;border-radius:999px;margin-bottom:6px;}.card p{margin:0;font-size:12.5px;line-height:1.65;white-space:pre-line;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b5c276d4a70a7572b40865c55062d1c3 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_b5c276d4a70a7572b40865c55062d1c3" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b5c276d4a70a7572b40865c55062d1c3 = L.map(
+                "map_b5c276d4a70a7572b40865c55062d1c3",
+                {
+                    center: [30.047909566666664, 31.241707383333335],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_6db44fd7852b9a10e8938cc0318157e7 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_6db44fd7852b9a10e8938cc0318157e7.addTo(map_b5c276d4a70a7572b40865c55062d1c3);
+        
+    
+            var marker_207a51afbeac203a8bab2db76b41358b = L.marker(
+                [30.04443, 31.23576],
+                {
+}
+            ).addTo(map_b5c276d4a70a7572b40865c55062d1c3);
+        
+    
+            var icon_acb6dfdf33f8e7f41947fa4d09f2a661 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "map-marker",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6ef7b6699fbb447a49166bcc504d63b3 = L.popup({
+  "maxWidth": 310,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_07d8995bcc0f1c5f4505e3354eb507e3 = $(`<div id="html_07d8995bcc0f1c5f4505e3354eb507e3" style="width: 100.0%; height: 100.0%;"><div class='card'><img src='https://upload.wikimedia.org/wikipedia/commons/7/7b/Tahrir_square_1920.jpg' onerror='this.style.display="none"'><h4>ميدان التحرير</h4><div class='tag'>square</div><p>كان يُعرف باسم ميدان الإسماعيلية نسبة إلى الخديوي إسماعيل، وتشكّل ضمن مشروعه لتحديث القاهرة وإنشاء حي الإسماعيلية، ولا يُنسب إلى مصمم واحد. كان ساحة حضرية تربط محاور رئيسية في وسط القاهرة. اشتُهر باسم التحرير بعد ثورة 1919 وسُمّي رسمياً ميدان التحرير سنة 1953 بعد ثورة 1952، وأصبح مكاناً للتجمعات والأحداث العامة.</p></div></div>`)[0];
+                popup_6ef7b6699fbb447a49166bcc504d63b3.setContent(html_07d8995bcc0f1c5f4505e3354eb507e3);
+            
+        
+
+        marker_207a51afbeac203a8bab2db76b41358b.bindPopup(popup_6ef7b6699fbb447a49166bcc504d63b3)
+        ;
+
+        
+    
+    
+            marker_207a51afbeac203a8bab2db76b41358b.bindTooltip(
+                `<div>
+                     ميدان التحرير
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_207a51afbeac203a8bab2db76b41358b.setIcon(icon_acb6dfdf33f8e7f41947fa4d09f2a661);
+            
+    
+            var marker_7a1161d0c4c3099daa05785d497e9731 = L.marker(
+                [30.04595, 31.237],
+                {
+}
+            ).addTo(map_b5c276d4a70a7572b40865c55062d1c3);
+        
+    
+            var icon_d3063d060dc25ce9d6600e010d72249d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "map-marker",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ad00e188167a0f62100a3d04a04b6f82 = L.popup({
+  "maxWidth": 310,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_fc9620a6fd66a5f29b81f4ccd24ab7fe = $(`<div id="html_fc9620a6fd66a5f29b81f4ccd24ab7fe" style="width: 100.0%; height: 100.0%;"><div class='card'><img src='https://upload.wikimedia.org/wikipedia/commons/6/69/CAIRO._--_Chareh_Kasr-El-Nil_%28n.d.%29_-_front_-_TIMEA.jpg' onerror='this.style.display="none"'><h4>شارع قصر النيل</h4><div class='tag'>street</div><p>محور رئيسي في وسط القاهرة بين ميدان التحرير وميدان طلعت حرب (المقطع المرجعي)، ارتبط تطويره بتحديث القاهرة في القرن التاسع عشر. تنسب محافظة القاهرة تمهيد المنطقة إلى إبراهيم باشا وتصميم الشارع إلى علي مبارك. ويرتبط الاسم بقصر قصر النيل المطل على النيل. ارتبط في بداياته بثكنات قصر النيل، ثم أصبح شارعاً تجارياً يضم محالّ وبنوكاً ومقاهي ومنشآت ترفيهية.</p></div></div>`)[0];
+                popup_ad00e188167a0f62100a3d04a04b6f82.setContent(html_fc9620a6fd66a5f29b81f4ccd24ab7fe);
+            
+        
+
+        marker_7a1161d0c4c3099daa05785d497e9731.bindPopup(popup_ad00e188167a0f62100a3d04a04b6f82)
+        ;
+
+        
+    
+    
+            marker_7a1161d0c4c3099daa05785d497e9731.bindTooltip(
+                `<div>
+                     شارع قصر النيل
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7a1161d0c4c3099daa05785d497e9731.setIcon(icon_d3063d060dc25ce9d6600e010d72249d);
+            
+    
+            var marker_1697ceb3aa0ce20d6430f919ac734162 = L.marker(
+                [30.0559532, 31.2445751],
+                {
+}
+            ).addTo(map_b5c276d4a70a7572b40865c55062d1c3);
+        
+    
+            var icon_2ce83548dd70ecd29593a01faa554f49 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "map-marker",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2b2e4251bce04c9f45e3669a927807a6 = L.popup({
+  "maxWidth": 310,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_244ede35d249c6a7e37e25a4ef7f3979 = $(`<div id="html_244ede35d249c6a7e37e25a4ef7f3979" style="width: 100.0%; height: 100.0%;"><div class='card'><img src='https://upload.wikimedia.org/wikipedia/commons/6/6f/Le_Caire._Rue_Emad_el-Dine%2C_vers_la_place_Suares_-_btv1b531201690_%282_of_2%29.jpg' onerror='this.style.display="none"'><h4>شارع عماد الدين</h4><div class='tag'>street</div><p>لا تتوافر نسبة موثقة لفتح الشارع إلى شخص بعينه، وهو جزء من شبكة شوارع وسط القاهرة التي توسعت في عهد الخديوي إسماعيل وما بعده. جزؤه الجنوبي كان مركزاً مالياً فيه بنوك، وجزؤه الشمالي أصبح مركزاً للترفيه بالمسارح والسينمات والملاهي، حتى لُقّب ببرودواي مصر. كان فيه نحو 15 مسرحاً و11 دار سينما، وتراجع بريقه بعد حريق القاهرة 1952 والتأميم.</p></div></div>`)[0];
+                popup_2b2e4251bce04c9f45e3669a927807a6.setContent(html_244ede35d249c6a7e37e25a4ef7f3979);
+            
+        
+
+        marker_1697ceb3aa0ce20d6430f919ac734162.bindPopup(popup_2b2e4251bce04c9f45e3669a927807a6)
+        ;
+
+        
+    
+    
+            marker_1697ceb3aa0ce20d6430f919ac734162.bindTooltip(
+                `<div>
+                     شارع عماد الدين
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1697ceb3aa0ce20d6430f919ac734162.setIcon(icon_2ce83548dd70ecd29593a01faa554f49);
+            
+    
+            var marker_5151d2a61dff06f7bbd34cdbfcbe2460 = L.marker(
+                [30.05075, 31.24705],
+                {
+}
+            ).addTo(map_b5c276d4a70a7572b40865c55062d1c3);
+        
+    
+            var icon_7e0107c0009097d9854a32670c136395 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "map-marker",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4f0563274b4464e6d69a97deccd8e058 = L.popup({
+  "maxWidth": 310,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_8d63519a9e7f6242c02aff9e8afb5e2c = $(`<div id="html_8d63519a9e7f6242c02aff9e8afb5e2c" style="width: 100.0%; height: 100.0%;"><div class='card'><img src='https://upload.wikimedia.org/wikipedia/commons/4/43/ModernEgypt%2C_Khedivial_Opera_House%2C_BAP_25803.jpg' onerror='this.style.display="none"'><h4>ميدان الأوبرا (دار الأوبرا الخديوية القديمة)</h4><div class='tag'>square</div><p>أُنشئ الميدان في عهد الخديوي إسماعيل، وأقيمت عليه دار الأوبرا الخديوية ضمن الاحتفال بافتتاح قناة السويس، وصمّمها المعماري الإيطالي بيترو أفوسكاني. افتُتحت في 1 نوفمبر 1869 بعرض ريغوليتو لفيردي، وقُدّمت أوبرا عايدة لأول مرة في 24 ديسمبر 1871، واحترقت بالكامل في 28 أكتوبر 1971. يضم الميدان تمثال إبراهيم باشا للنحات الفرنسي شارل كوردييه. الإحداثيات لموقع الميدان بمنطقة الأزبكية وليس دار الأوبرا الحالية بالزمالك.</p></div></div>`)[0];
+                popup_4f0563274b4464e6d69a97deccd8e058.setContent(html_8d63519a9e7f6242c02aff9e8afb5e2c);
+            
+        
+
+        marker_5151d2a61dff06f7bbd34cdbfcbe2460.bindPopup(popup_4f0563274b4464e6d69a97deccd8e058)
+        ;
+
+        
+    
+    
+            marker_5151d2a61dff06f7bbd34cdbfcbe2460.bindTooltip(
+                `<div>
+                     ميدان الأوبرا (دار الأوبرا الخديوية القديمة)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5151d2a61dff06f7bbd34cdbfcbe2460.setIcon(icon_7e0107c0009097d9854a32670c136395);
+            
+    
+            var marker_85e7e5e6414cac6d50cff76d30024ec2 = L.marker(
+                [30.04763, 31.23847],
+                {
+}
+            ).addTo(map_b5c276d4a70a7572b40865c55062d1c3);
+        
+    
+            var icon_8636626c955cda51cdf9c49e7261931b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "map-marker",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f819d2e3e20aa96875b76265bb7d3d13 = L.popup({
+  "maxWidth": 310,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_ba8e2ad79d752fea8cc14486ad88db90 = $(`<div id="html_ba8e2ad79d752fea8cc14486ad88db90" style="width: 100.0%; height: 100.0%;"><div class='card'><img src='https://upload.wikimedia.org/wikipedia/commons/a/a1/TalaatHarb_Square_Cairo_WWI.jpg' onerror='this.style.display="none"'><h4>ميدان طلعت حرب</h4><div class='tag'>square</div><p>كان يُعرف باسم ميدان سليمان باشا نسبة إلى سليمان باشا الفرنساوي، ثم حمل اسم طلعت حرب سنة 1954 تكريماً لرائد الاقتصاد المصري ومؤسس بنك مصر، وفي العام نفسه نُقل تمثال سليمان باشا إلى المتحف الحربي، ثم أُقيم تمثال طلعت حرب للنحات فتحي محمود. كان نقطة التقاء للحركة التجارية والاجتماعية في وسط البلد، وأحاطت به مبانٍ ومحالّ ومقاهٍ مشهورة مثل جروبي وكافيه ريش.</p></div></div>`)[0];
+                popup_f819d2e3e20aa96875b76265bb7d3d13.setContent(html_ba8e2ad79d752fea8cc14486ad88db90);
+            
+        
+
+        marker_85e7e5e6414cac6d50cff76d30024ec2.bindPopup(popup_f819d2e3e20aa96875b76265bb7d3d13)
+        ;
+
+        
+    
+    
+            marker_85e7e5e6414cac6d50cff76d30024ec2.bindTooltip(
+                `<div>
+                     ميدان طلعت حرب
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_85e7e5e6414cac6d50cff76d30024ec2.setIcon(icon_8636626c955cda51cdf9c49e7261931b);
+            
+    
+            var marker_3d838fc59bf07afc15f97c13bb4c3ee0 = L.marker(
+                [30.0427442, 31.2473892],
+                {
+}
+            ).addTo(map_b5c276d4a70a7572b40865c55062d1c3);
+        
+    
+            var icon_bd246be593d75e1171ae9b93754c08c4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkblue",
+  "iconColor": "white",
+  "icon": "map-marker",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f0f60987ec239e30fba2c8f824efe6ce = L.popup({
+  "maxWidth": 310,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_72b0670fa09dcbe7159bf3e1d1379f11 = $(`<div id="html_72b0670fa09dcbe7159bf3e1d1379f11" style="width: 100.0%; height: 100.0%;"><div class='card'><img src='https://upload.wikimedia.org/wikipedia/commons/7/77/Abdeenpalace.jpg' onerror='this.style.display="none"'><h4>قصر عابدين</h4><div class='tag'>landmark</div><p>بدأ الخديوي إسماعيل إنشاءه سنة 1863 على موقع منزل صغير كان يملكه عابدين بك، أحد قادة جيش محمد علي، وصمّمه المعماري الفرنسي ليون روسو. انتقل إليه إسماعيل سنة 1872 وافتُتح رسمياً سنة 1874 مقراً للحكم والإقامة الملكية بدلاً من القلعة، وظل المقر الرئيسي للأسرة المالكة حتى ثورة 1952، ولا يزال يُستخدم في المناسبات الرسمية.</p></div></div>`)[0];
+                popup_f0f60987ec239e30fba2c8f824efe6ce.setContent(html_72b0670fa09dcbe7159bf3e1d1379f11);
+            
+        
+
+        marker_3d838fc59bf07afc15f97c13bb4c3ee0.bindPopup(popup_f0f60987ec239e30fba2c8f824efe6ce)
+        ;
+
+        
+    
+    
+            marker_3d838fc59bf07afc15f97c13bb4c3ee0.bindTooltip(
+                `<div>
+                     قصر عابدين
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3d838fc59bf07afc15f97c13bb4c3ee0.setIcon(icon_bd246be593d75e1171ae9b93754c08c4);
+            
+</script>
+</html>
